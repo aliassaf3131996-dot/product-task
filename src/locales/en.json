@@ -1,0 +1,88 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try Again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "search": "Search...",
+    "noResults": "No results found",
+    "back": "Back",
+    "pleaseWait": "Please wait..."
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Explore our collection",
+    "searchPlaceholder": "Search products...",
+    "categoryLabel": "Category",
+    "allCategories": "All",
+    "loading": "Loading products...",
+    "loadingMore": "Loading more...",
+    "noResults": "No products found",
+    "noResultsDesc": "Try a different search term or category",
+    "errorTitle": "Failed to load products",
+    "errorDesc": "Something went wrong. Please try again.",
+    "retry": "Try Again",
+    "price": "Price",
+    "rating": "Rating",
+    "stock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "lowStock": "Low Stock",
+    "brand": "Brand",
+    "category": "Category",
+    "description": "Description",
+    "discount": "off",
+    "reviews": "Reviews",
+    "warranty": "Warranty",
+    "shipping": "Shipping",
+    "returnPolicy": "Return Policy",
+    "addedToFavorites": "Added to favorites",
+    "removedFromFavorites": "Removed from favorites",
+    "sku": "SKU",
+    "minimumOrder": "Min. Order",
+    "availability": "Availability"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "subtitle": "Your saved items",
+    "empty": "No favorites yet",
+    "emptyDesc": "Tap the heart on any product to save it here",
+    "remove": "Remove from favorites"
+  },
+  "tabs": {
+    "products": "Products",
+    "favorites": "Favorites",
+    "settings": "Settings"
+  },
+  "settings": {
+    "title": "Settings",
+    "appearance": "Appearance",
+    "language": "Language",
+    "chooseLanguage": "Choose your preferred language",
+    "restartRequired": "Restart Required",
+    "restartMessage": "Please restart the app to apply the language change."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "languages": {
+    "en": "English",
+    "ar": "العربية"
+  },
+  "errors": {
+    "networkError": "Network error. Check your internet connection.",
+    "serverError": "Something went wrong. Please try again later.",
+    "timeout": "Request timed out. Please try again.",
+    "somethingWentWrong": "Something went wrong",
+    "unexpectedError": "An unexpected error occurred. Please try again."
+  },
+  "feedback": {
+    "offline": "You are currently offline"
+  },
+  "offline": {
+    "backOnline": "Back online",
+    "noConnection": "No internet connection"
+  }
+}

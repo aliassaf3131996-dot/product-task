@@ -77,14 +77,33 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.architectx"
+    namespace = "com.iqrax.architectx"
     defaultConfig {
-        applicationId "com.architectx"
+        applicationId = "com.iqrax.architectx"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
     }
+
+    flavorDimensions "environment"
+    productFlavors {
+        dev {
+            dimension "environment"
+            applicationIdSuffix ".dev"
+            resValue "string", "app_name", "ArchitectX Dev"
+        }
+        staging {
+            dimension "environment"
+            applicationIdSuffix ".staging"
+            resValue "string", "app_name", "ArchitectX Staging"
+        }
+        prod {
+            dimension "environment"
+            resValue "string", "app_name", "ArchitectX"
+        }
+    }
+
     signingConfigs {
         debug {
             storeFile file('debug.keystore')
@@ -98,6 +117,7 @@ android {
             signingConfig signingConfigs.debug
         }
         release {
+            shrinkResources false
             // Caution! In production, you need to generate your own keystore file.
             // see https://reactnative.dev/docs/signed-apk-android.
             signingConfig signingConfigs.debug

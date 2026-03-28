@@ -23,11 +23,6 @@ target 'ArchitectX' do
     :app_path => "#{Pod::Config.instance.installation_root}/.."
   )
 
-  target 'ArchitectXTests' do
-    inherit! :complete
-    # Pods for testing
-  end
-
   post_install do |installer|
     # https://github.com/facebook/react-native/blob/main/packages/react-native/scripts/react_native_pods.rb#L197-L202
     react_native_post_install(
@@ -36,5 +31,21 @@ target 'ArchitectX' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
+
+    # Remove EXCLUDED_ARCHS for simulator so we can build native arm64 (no Rosetta)
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = ''
+      end
+    end
+
+    # Also patch the generated xcconfig files
+    installer.generated_aggregate_targets.each do |aggregate_target|
+      aggregate_target.xcconfigs.each do |config_name, config|
+        config.attributes.delete('EXCLUDED_ARCHS[sdk=iphonesimulator*]')
+        xcconfig_path = aggregate_target.xcconfig_path(config_name)
+        config.save_as(xcconfig_path)
+      end
+    end
   end
 end

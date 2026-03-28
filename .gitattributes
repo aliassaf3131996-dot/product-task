@@ -1,0 +1,38 @@
+# Auto detect text files and ensure LF line endings
+* text=auto eol=lf
+
+# Explicitly declare text files
+*.ts text
+*.tsx text
+*.js text
+*.jsx text
+*.json text
+*.css text
+*.md text
+*.yml text
+*.yaml text
+
+# Declare binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.svg text
+
+# Android
+*.gradle text
+*.java text
+*.kt text
+*.xml text
+
+# iOS
+*.m text
+*.h text
+*.swift text
+*.plist text
+*.pbxproj binary
